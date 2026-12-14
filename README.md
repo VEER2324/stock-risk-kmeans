@@ -16,4 +16,4 @@ The notebook uses publicly available historical market prices from Yahoo Finance
 
 ## Author
 
-Veer Patel · DSA 412 · NC State University · Fall 2026
+Veer Patel · NC State University · Fall 2026
